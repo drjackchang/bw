@@ -3918,5 +3918,25 @@
     "year": 2008,
     "source": "orcid-sync",
     "needs_review": true
+  },
+  {
+    "id": "orcid-231297655",
+    "authors": "Williams B, et al.",
+    "title": "Predatory Publishing in Paramedicine: A Longitudinal Analysis",
+    "venue": "Journal of Hospital Librarianship",
+    "year": 2026,
+    "doi": "10.1080/15323269.2026.2749783",
+    "source": "orcid-sync",
+    "needs_review": true
+  },
+  {
+    "id": "orcid-231711161",
+    "authors": "Williams B, et al.",
+    "title": "Prehospital recognition and differentiation of seizure presentations by paramedics and ambulance nurses: A scoping review",
+    "venue": "Seizure: European Journal of Epilepsy",
+    "year": 2026,
+    "doi": "10.1016/j.seizure.2026.10.017",
+    "source": "orcid-sync",
+    "needs_review": true
   }
 ]
