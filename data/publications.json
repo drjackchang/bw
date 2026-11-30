@@ -4616,5 +4616,15 @@
     "year": 2004,
     "source": "orcid-sync",
     "needs_review": true
+  },
+  {
+    "id": "orcid-234748165",
+    "authors": "Williams B, et al.",
+    "title": "Simulation in pediatric prehospital emergency care: A systematic review of education, performance assessment, and device and system evaluation",
+    "venue": "Clinical Simulation in Nursing",
+    "year": 2026,
+    "doi": "10.1016/j.ecns.2026.102130",
+    "source": "orcid-sync",
+    "needs_review": true
   }
 ]
