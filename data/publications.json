@@ -4626,5 +4626,15 @@
     "doi": "10.1016/j.ecns.2026.102130",
     "source": "orcid-sync",
     "needs_review": true
+  },
+  {
+    "id": "orcid-237289654",
+    "authors": "Williams B, et al.",
+    "title": "Deliberate Practice in simulation-based healthcare education: A scoping review of clinical skill development",
+    "venue": "Clinical Simulation in Nursing",
+    "year": 2027,
+    "doi": "10.1016/j.ecns.2026.102149",
+    "source": "orcid-sync",
+    "needs_review": true
   }
 ]
